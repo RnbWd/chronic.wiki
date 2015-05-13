@@ -1,1 +1,2 @@
-Much love <3
+- [Old API](https://github.com/RnbWd/chronic/wiki/Old-API)
+- [Old Readme](https://github.com/RnbWd/chronic/wiki/Old-Readme)
