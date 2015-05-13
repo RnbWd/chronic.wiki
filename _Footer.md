@@ -1,3 +1,4 @@
 - [Old API](https://github.com/RnbWd/chronic/wiki/Old-API)
+- [Old Rationale](https://github.com/RnbWd/chronic/wiki/Old-Rational)
 - [Old Readme](https://github.com/RnbWd/chronic/wiki/Old-Readme)
-- [Old Readme](https://github.com/RnbWd/chronic/wiki/Old-Todo)
+- [Old Todo](https://github.com/RnbWd/chronic/wiki/Old-Todo)
